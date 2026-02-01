@@ -1,0 +1,16 @@
+{
+    "name": "enyi/ellington-investment-trader",
+    "description": "A trusted digital marketplace for trading physical gold, silver, and precious metals with real-time pricing and secure storage.",
+    "type": "project",
+    "require": {
+        "vlucas/phpdotenv": "^5.4",
+        "firebase/php-jwt": "^6.11"
+    },
+    "authors": [
+        {
+            "name": "Enyinna",
+            "email": "enyoibe@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
